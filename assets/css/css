@@ -1,0 +1,612 @@
+/* ============================================================
+   ESTILO GERAL DA PÁGINA
+   Arena Pro Sports
+   ============================================================ */
+
+/* Remove margens e espaçamentos padrões dos elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo principal da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F6F9;
+    color: #1E293B;
+    line-height: 1.6;
+}
+
+
+/* ============================================================
+   CABEÇALHO
+   ============================================================ */
+
+#cabecalho-principal {
+    background-color: #0F172A;
+    color: #FFFFFF;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+/* Título principal */
+#cabecalho-principal h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Texto abaixo do título */
+#cabecalho-principal p {
+    font-size: 17px;
+}
+
+/* Linha abaixo do cabeçalho */
+#cabecalho-principal hr {
+    width: 80%;
+    margin: 20px auto 0;
+    border: 0;
+    border-top: 2px solid #3B82F6;
+}
+
+
+/* ============================================================
+   CONTEÚDO PRINCIPAL
+   ============================================================ */
+
+#conteudo-principal {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+
+/* ============================================================
+   SEÇÕES
+   ============================================================ */
+
+section {
+    background-color: #FFFFFF;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+}
+
+/* Títulos das seções */
+section h2 {
+    color: #1E3A8A;
+    font-size: 25px;
+    margin-bottom: 12px;
+    border-left: 5px solid #2563EB;
+    padding-left: 12px;
+}
+
+/* Texto das seções */
+section > p {
+    margin-bottom: 20px;
+    color: #475569;
+}
+
+
+/* ============================================================
+   SUBTÍTULOS
+   ============================================================ */
+
+h3 {
+    color: #1E40AF;
+    font-size: 19px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+
+/* ============================================================
+   LISTAS
+   ============================================================ */
+
+/* Lista principal */
+.lista-categorias {
+    padding-left: 30px;
+    margin-bottom: 25px;
+}
+
+/* Itens da lista principal */
+.lista-categorias > li {
+    margin-bottom: 15px;
+}
+
+/* Sublistas */
+.sublista-categorias {
+    margin-top: 8px;
+    padding-left: 25px;
+}
+
+/* Itens das sublistas */
+.sublista-categorias li {
+    margin-bottom: 6px;
+}
+
+
+/* ============================================================
+   LISTA NUMERADA
+   ============================================================ */
+
+.lista-ranking {
+    padding-left: 30px;
+    margin-bottom: 25px;
+}
+
+.lista-ranking li {
+    margin-bottom: 8px;
+}
+
+
+/* ============================================================
+   GLOSSÁRIO
+   ============================================================ */
+
+.glossario-tecnico {
+    margin-top: 15px;
+}
+
+/* Termos */
+.glossario-tecnico dt {
+    color: #1E3A8A;
+    font-size: 17px;
+    margin-top: 18px;
+}
+
+/* Definições */
+.glossario-tecnico dd {
+    margin-left: 25px;
+    margin-top: 5px;
+    color: #475569;
+}
+
+
+/* ============================================================
+   LINHAS DE SEPARAÇÃO
+   ============================================================ */
+
+main hr {
+    border: 0;
+    border-top: 1px solid #CBD5E1;
+    margin: 25px auto;
+    width: 90%;
+}
+
+
+/* ============================================================
+   TABELA DE PRODUTOS
+   ============================================================ */
+
+.tabela-produtos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* Título da tabela */
+.tabela-produtos caption {
+    caption-side: top;
+    text-align: left;
+    padding: 12px 0;
+    color: #1E3A8A;
+    font-size: 17px;
+}
+
+/* Cabeçalho */
+.tabela-produtos thead {
+    background-color: #0F172A;
+    color: #FFFFFF;
+}
+
+/* Células */
+.tabela-produtos th,
+.tabela-produtos td {
+    border: 1px solid #CBD5E1;
+    padding: 12px;
+}
+
+/* Cabeçalhos */
+.tabela-produtos th {
+    text-align: center;
+}
+
+/* Células comuns */
+.tabela-produtos td {
+    vertical-align: middle;
+}
+
+/* Categoria */
+.celula-categoria {
+    background-color: #E2E8F0;
+    color: #1E3A8A;
+    text-align: center;
+}
+
+/* Estoque disponível */
+.estoque {
+    background-color: #DCFCE7;
+    color: #166534;
+    text-align: center;
+}
+
+/* Últimas unidades */
+.ultimas-unidades {
+    background-color: #FEF9C3;
+    color: #854D0E;
+    text-align: center;
+}
+
+/* Produto esgotado */
+.esgotado {
+    background-color: #FEE2E2;
+    color: #991B1B;
+    text-align: center;
+}
+
+
+/* ============================================================
+   RODAPÉ DAS TABELAS
+   ============================================================ */
+
+.tabela-produtos tfoot td {
+    background-color: #E2E8F0;
+    text-align: center;
+    color: #475569;
+}
+
+
+/* ============================================================
+   TABELA DE SUPRIMENTOS
+   ============================================================ */
+
+.tabela-suprimentos-pai {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    margin-top: 20px;
+}
+
+/* Título */
+.tabela-suprimentos-pai caption {
+    caption-side: top;
+    text-align: left;
+    color: #1E3A8A;
+    font-size: 17px;
+    padding: 12px 0;
+}
+
+/* Cabeçalho */
+.tabela-suprimentos-pai thead {
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+}
+
+/* Células */
+.tabela-suprimentos-pai th,
+.tabela-suprimentos-pai td {
+    border: 1px solid #64748B;
+    padding: 12px;
+}
+
+/* Alinhamento dos cabeçalhos */
+.tabela-suprimentos-pai th {
+    text-align: center;
+}
+
+/* Fundo das células principais */
+.tabela-suprimentos-pai tbody > tr > td {
+    vertical-align: top;
+    background-color: #F8FAFC;
+}
+
+
+/* ============================================================
+   TABELAS INTERNAS DE FORNECEDORES
+   ============================================================ */
+
+.tabela-fornecedores-filha {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+/* Cabeçalho das tabelas internas */
+.tabela-fornecedores-filha thead {
+    background-color: #475569;
+    color: #FFFFFF;
+}
+
+/* Células das tabelas internas */
+.tabela-fornecedores-filha th,
+.tabela-fornecedores-filha td {
+    border: 1px solid #CBD5E1;
+    padding: 8px;
+    font-size: 13px;
+}
+
+/* Cabeçalho das tabelas internas */
+.tabela-fornecedores-filha th {
+    text-align: center;
+}
+
+/* Custo destacado */
+.tabela-fornecedores-filha .custo-destaque {
+    background-color: #ECFDF5;
+    color: #065F46;
+    text-align: right;
+}
+
+
+/* ============================================================
+   FORMULÁRIO
+   ============================================================ */
+
+.formulario-cadastro {
+    width: 100%;
+}
+
+/* Grupos do formulário */
+.grupo-campos {
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #F8FAFC;
+}
+
+/* Título do grupo */
+.grupo-campos legend {
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+/* ============================================================
+   CAMPOS DO FORMULÁRIO
+   ============================================================ */
+
+.campo-form {
+    margin-bottom: 18px;
+}
+
+/* Labels */
+.campo-form label {
+    display: block;
+    font-weight: bold;
+    color: #1E293B;
+    margin-bottom: 7px;
+}
+
+/* Campos de entrada */
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #94A3B8;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    color: #1E293B;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+/* Quando o usuário seleciona um campo */
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 2px #DBEAFE;
+}
+
+
+/* ============================================================
+   CAMPOS LADO A LADO
+   ============================================================ */
+
+.linha-dupla {
+    display: flex;
+    gap: 20px;
+}
+
+.linha-dupla .campo-form {
+    flex: 1;
+}
+
+
+/* ============================================================
+   RADIO E CHECKBOX
+   ============================================================ */
+
+.grupo-opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 8px;
+}
+
+.opcao-inline {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal !important;
+}
+
+/* Tamanho dos radio buttons e checkboxes */
+.opcao-inline input[type="radio"],
+.opcao-inline input[type="checkbox"] {
+    width: auto;
+}
+
+
+/* ============================================================
+   BOTÕES
+   ============================================================ */
+
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* Estilo geral dos botões */
+.acoes-formulario button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Botão limpar */
+.btn-limpar {
+    background-color: #64748B;
+    color: #FFFFFF;
+}
+
+/* Efeito do botão limpar */
+.btn-limpar:hover {
+    background-color: #475569;
+}
+
+/* Botão enviar */
+.btn-enviar {
+    background-color: #2563EB;
+    color: #FFFFFF;
+}
+
+/* Efeito do botão enviar */
+.btn-enviar:hover {
+    background-color: #1D4ED8;
+}
+
+
+/* ============================================================
+   RODAPÉ
+   ============================================================ */
+
+#rodape-principal {
+    background-color: #0F172A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 30px;
+}
+
+/* Linha do rodapé */
+#rodape-principal hr {
+    width: 80%;
+    margin: 0 auto 15px;
+    border: 0;
+    border-top: 1px solid #64748B;
+}
+
+/* Texto do rodapé */
+#rodape-principal p {
+    margin: 0;
+    color: #CBD5E1;
+}
+
+
+/* ============================================================
+   RESPONSIVIDADE
+   Adapta a página para telas menores.
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    /* Reduz a largura do conteúdo */
+    #conteudo-principal {
+        width: 95%;
+    }
+
+    /* Reduz o tamanho do título */
+    #cabecalho-principal h1 {
+        font-size: 25px;
+    }
+
+    /* Reduz o espaçamento das seções */
+    section {
+        padding: 20px;
+    }
+
+    /* Permite rolagem horizontal nas tabelas */
+    .tabela-produtos,
+    .tabela-suprimentos-pai {
+        display: block;
+        overflow-x: auto;
+    }
+
+    /* Campos deixam de ficar lado a lado */
+    .linha-dupla {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    /* Opções ficam uma abaixo da outra */
+    .grupo-opcoes {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    /* Botões ocupam mais espaço */
+    .acoes-formulario {
+        flex-direction: column;
+    }
+
+    .acoes-formulario button {
+        width: 100%;
+    }
+
+}
+
+
+/* ============================================================
+   RESPONSIVIDADE PARA CELULARES PEQUENOS
+   ============================================================ */
+
+@media (max-width: 480px) {
+
+    #cabecalho-principal {
+        padding: 25px 15px;
+    }
+
+    #cabecalho-principal h1 {
+        font-size: 21px;
+    }
+
+    #cabecalho-principal p {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    .tabela-produtos,
+    .tabela-suprimentos-pai {
+        font-size: 12px;
+    }
+
+}
+

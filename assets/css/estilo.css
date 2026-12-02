@@ -1,0 +1,44 @@
+/* Configuração geral da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d7e7ff;
+    color: #000000; /* Todo o texto fica preto */
+    margin: 0;
+    padding: 0;
+}
+
+/* Título principal */
+#cabecalho-principal h1 {
+    color: #459cff; /* Azul */
+    text-align: center;
+}
+
+/* Texto abaixo do título principal */
+#cabecalho-principal p {
+    color: #0e437f;
+    text-align: center;
+}
+
+/* Subtítulos das seções */
+section h2 {
+    color: #0e437f /* Azul */
+    
+}
+
+/* Títulos menores */
+section h3 {
+    color: #0e437f; /* Azul */
+}
+
+/* Textos, parágrafos e listas ficam pretos */
+p,
+li,
+dt,
+dd,
+label,
+td,
+th {
+    color: #000000;
+}
+
+/* Textos no meio para a página ficar mais organizada */
